@@ -30,9 +30,9 @@ Paste this into your MCP client's config (Cursor, Claude Code, Codex, etc.), fil
 }
 ```
 
-Note: `npx @moncashconnect/mcp` will work once the package is published to npm. It is not on npm yet. Until then, use the local dev setup below and point `command` at `node` instead.
+The package is published on npm, so `npx -y @moncashconnect/mcp` works out of the box with the config above. No manual install needed.
 
-## Local development / running unpublished
+## Local development / running from source
 
 ```bash
 npm install
