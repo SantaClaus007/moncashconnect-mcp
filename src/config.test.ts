@@ -14,7 +14,7 @@ test("loadConfig rejects a non-read-only key", () => {
 test("loadConfig accepts an sk_ro_ key and defaults the base URL", () => {
   const c = loadConfig({ MONCASHCONNECT_API_KEY: "sk_ro_test_" + "a".repeat(48) });
   assert.equal(c.apiKey.startsWith("sk_ro_test_"), true);
-  assert.equal(c.baseUrl, "https://api.moncashconnect.com/functions/v1");
+  assert.equal(c.baseUrl, "https://api.moncashconnect.com/v1");
   assert.equal(typeof c.version, "string");
 });
 

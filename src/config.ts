@@ -1,6 +1,6 @@
 // src/config.ts
-const DEFAULT_BASE_URL = "https://api.moncashconnect.com/functions/v1";
-export const PKG_VERSION = "0.1.0"; // keep in sync with package.json
+const DEFAULT_BASE_URL = "https://api.moncashconnect.com/v1";
+export const PKG_VERSION = "0.1.1"; // keep in sync with package.json
 
 export interface Config {
   apiKey: string;
