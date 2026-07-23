@@ -4,20 +4,27 @@
   "description": "MCP server for MonCashConnect: read-only payment tools for AI coding assistants.",
   "type": "module",
   "license": "MIT",
-  "bin": { "moncashconnect-mcp": "dist/index.js" },
-  "files": ["dist"],
+  "bin": {
+    "moncashconnect-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test src/**/*.test.ts",
     "start": "tsx src/index.ts"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
     "zod": "^3.23.8"
   },
   "devDependencies": {
+    "@types/node": "^20.19.43",
     "tsx": "^4.19.0",
     "typescript": "^5.6.0"
   }
