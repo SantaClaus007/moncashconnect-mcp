@@ -4,6 +4,23 @@
   "description": "MCP server for MonCashConnect: read-only payment tools for AI coding assistants.",
   "type": "module",
   "license": "MIT",
+  "author": "MonCashConnect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SantaClaus007/moncashconnect-mcp.git"
+  },
+  "homepage": "https://moncashconnect.com",
+  "bugs": {
+    "url": "https://github.com/SantaClaus007/moncashconnect-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "moncash",
+    "moncashconnect",
+    "payments",
+    "haiti"
+  ],
   "bin": {
     "moncashconnect-mcp": "dist/index.js"
   },
@@ -14,7 +31,8 @@
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test src/**/*.test.ts",
-    "start": "tsx src/index.ts"
+    "start": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
   },
   "engines": {
     "node": ">=20"
